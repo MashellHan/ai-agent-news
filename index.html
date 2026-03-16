@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agent News | AI 智能体新闻周报</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <style>
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, var(--card-bg) 0%, var(--sidebar-bg) 100%);
+            border-radius: 16px;
+            margin-bottom: 40px;
+        }
+        .hero h1 { font-size: 48px; margin-bottom: 16px; }
+        .hero p { font-size: 18px; color: var(--text-muted); max-width: 600px; margin: 0 auto; }
+        .stats-bar { display: flex; justify-content: center; gap: 40px; margin-top: 32px; flex-wrap: wrap; }
+        .stat-item { text-align: center; }
+        .stat-value { font-size: 32px; font-weight: 700; color: var(--accent); }
+        .stat-label { font-size: 14px; color: var(--text-muted); }
+        .reports-list { max-width: 800px; margin: 0 auto; }
+        .report-card {
+            display: block; padding: 24px; background: var(--card-bg);
+            border: 1px solid var(--border); border-radius: 12px;
+            margin-bottom: 16px; text-decoration: none; transition: all 0.2s;
+        }
+        .report-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+        .report-card h2 { font-size: 20px; margin-bottom: 8px; color: var(--text); }
+        .report-card .meta { font-size: 14px; color: var(--text-muted); }
+        .sources {
+            max-width: 800px; margin: 40px auto; padding: 24px;
+            background: var(--card-bg); border-radius: 12px;
+        }
+        .sources h2 { font-size: 18px; margin-bottom: 16px; }
+        .source-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+        .source-item {
+            display: flex; align-items: center; gap: 12px; padding: 12px;
+            background: var(--sidebar-bg); border-radius: 8px; text-decoration: none; color: var(--text);
+        }
+        .source-item:hover { background: var(--hover-bg); }
+        .source-icon { font-size: 24px; }
+        .source-info h3 { font-size: 14px; margin-bottom: 2px; }
+        .source-info span { font-size: 12px; color: var(--text-muted); }
+    </style>
+</head>
+<body>
+    <div style="max-width: 1200px; margin: 0 auto; padding: 40px 20px;">
+        <header class="hero">
+            <h1>🤖 AI Agent News</h1>
+            <p>每周追踪 AI Agent、MCP 协议、编程助手等领域最新动态</p>
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <div class="stat-value">5</div>
+                    <div class="stat-label">本周热点</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">$25B</div>
+                    <div class="stat-label">Claude Code 年化收入</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">40%</div>
+                    <div class="stat-label">企业将集成 Agent</div>
+                </div>
+            </div>
+        </header>
+        
+        <section class="reports-list">
+            <h2 style="font-size: 24px; margin-bottom: 24px;">📚 最新报告</h2>
+            
+            <a href="reports/2026-03-16/" class="report-card">
+                <h2>🤖 AI Agent 周报：Claude Code 逆袭、MCP 生态爆发、Agentic AI 元年</h2>
+                <p class="meta">2026-03-16 · 5 个热点 · Claude Code / MCP / Agentic AI / 安全 / NVIDIA GTC</p>
+            </a>
+        </section>
+        
+        <section class="sources">
+            <h2>🔗 信息来源</h2>
+            <div class="source-list">
+                <a href="https://www.anthropic.com" target="_blank" class="source-item">
+                    <span class="source-icon">🧠</span>
+                    <div class="source-info"><h3>Anthropic</h3><span>Claude & Claude Code</span></div>
+                </a>
+                <a href="https://modelcontextprotocol.io" target="_blank" class="source-item">
+                    <span class="source-icon">🔌</span>
+                    <div class="source-info"><h3>MCP Protocol</h3><span>AI 统一接口标准</span></div>
+                </a>
+                <a href="https://openai.com" target="_blank" class="source-item">
+                    <span class="source-icon">💚</span>
+                    <div class="source-info"><h3>OpenAI</h3><span>GPT & Codex</span></div>
+                </a>
+                <a href="https://aiagentstore.ai" target="_blank" class="source-item">
+                    <span class="source-icon">🏪</span>
+                    <div class="source-info"><h3>AI Agent Store</h3><span>Agent 新闻聚合</span></div>
+                </a>
+            </div>
+        </section>
+        
+        <footer style="text-align: center; padding: 40px; color: var(--text-muted); font-size: 14px;">
+            <p>AI Agent News | 由 Neo 自动整理</p>
+            <p><a href="https://github.com/MashellHan/ai-agent-news" style="color: var(--accent);">GitHub</a></p>
+        </footer>
+    </div>
+</body>
+</html>
